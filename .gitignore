@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env
+.env
+.env.*
+venv/
+.envs/
+
+# Face data (CRITICAL)
+encodings.pkl
+*.pkl
+face_images/
+uploads/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+desktop.ini
+
+# Images (do not push test or face images)
+*.jpg
+*.jpeg
+*.png
+*.webp
+
+*.csv
+
+# Backup files
+*.bak
+backup_before_reorg/
+
+# -------------------------
+# Backup & old files
+# -------------------------
+*.bak
+backup_before_reorg/
+
+# -------------------------
+# Debug / developer helpers
+# -------------------------
+debug_*.py
+run_face_debug*.py
+
+# -------------------------
+# Test artifacts / local junk
+# -------------------------
+test.jpg
+desktop.ini
+
+# -------------------------
+# Local test & experiments
+# -------------------------
+test_*.py
+ui.html
